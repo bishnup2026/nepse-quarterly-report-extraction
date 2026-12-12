@@ -5,6 +5,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from ae3_tl.translate import contains_nepali, translate_preserving_numbers
 from ae3_tl.serve.render import has_text
+from ae3_tl.report_metadata import (
+    metadata_from_filename,
+    metadata_from_text,
+    report_filename,
+)
 
 
 def test_contains_nepali():
@@ -30,3 +35,26 @@ def test_numbers_and_symbols_are_preserved():
 def test_empty_table_is_not_treated_as_extracted_text():
     assert not has_text([["", "  "], [""]])
     assert has_text([["", " २,५०० "]])
+
+
+def test_report_filename_metadata():
+    metadata = metadata_from_filename("188._Q1_083-084_LICN")
+    assert metadata == {
+        "nepse_id": "188",
+        "quarter": "Q1",
+        "fiscal_year": "083-084",
+        "symbol": "LICN",
+    }
+    assert report_filename(metadata) == "188_Q1_083-084_LICN.csv"
+
+
+def test_report_metadata_can_be_inferred_from_ocr():
+    metadata = metadata_from_text(
+        "NEPSE ID: 188. First Quarter FY 2082/83. Stock Symbol: LICN"
+    )
+    assert metadata == {
+        "nepse_id": "188",
+        "quarter": "Q1",
+        "fiscal_year": "082-083",
+        "symbol": "LICN",
+    }

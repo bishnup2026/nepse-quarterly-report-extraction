@@ -168,9 +168,14 @@ python examples/run_local.py download
 
 ## NEPSE report image batch extraction
 
-The `examples/batch_extract_reports.py` command extracts every detected table
-from images in a folder. It writes one UTF-8 CSV beside each image, with
-`_table_01`, `_table_02`, etc. added when an image contains multiple tables.
+The `examples/batch_extract_reports.py` command extracts tables from images in
+a folder and writes one UTF-8 CSV per report image, beside its source. All
+detected tables are stacked in that CSV and labeled `Table 1`, `Table 2`, etc.
+The output name follows `NEPSEID_Qn_FYY-FYY_SYMBOL.csv` (for example,
+`188_Q1_083-084_LICN.csv`). It reads the fields from a matching source filename
+first, then tries to infer missing fields from page OCR. If required metadata
+cannot be identified, it records the missing fields in `extraction_manifest.csv`
+instead of guessing an output name.
 
 ```bash
 # Windows
@@ -179,6 +184,8 @@ python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Deskt
 # Include subfolders
 python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction" --recursive
 ```
+
+Use `--overwrite` to replace an existing CSV with the same report name.
 
 Install Tesseract with both required language models on Windows. From the
 repository root, run this in PowerShell:
