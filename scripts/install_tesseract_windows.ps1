@@ -50,7 +50,7 @@ if ($pathEntries -notcontains $installDir) {
 $env:Path = "$installDir;$env:Path"
 
 $languages = & $exe --list-langs 2>&1
-if ($LASTEXITCODE -ne 0 -or $languages -notmatch "(?m)^\s+eng\s*$" -or $languages -notmatch "(?m)^\s+nep\s*$") {
+if ($LASTEXITCODE -ne 0 -or $languages -notmatch "(?m)^\s*eng\s*$" -or $languages -notmatch "(?m)^\s*nep\s*$") {
     $languages | Write-Host
     throw "Tesseract did not verify both eng and nep. Check $tessdata and rerun this script."
 }
