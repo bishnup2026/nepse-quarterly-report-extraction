@@ -16,6 +16,7 @@
 import base64
 import hashlib
 import io
+import os
 import time
 from typing import Any
 
@@ -68,7 +69,10 @@ def extract(engine, settings, data: bytes, words_bytes: bytes | None = None, *,
         words = words_module.map_words(provided, matrix)
         source = "provided_words"
     elif settings.ocr_engine == "tesseract" and ocr.available():
-        words = ocr.words_from_image(working)
+        words = ocr.words_from_image(
+            working,
+            lang=os.environ.get("OCR_LANG", "eng+nep"),
+        )
         source = "ocr"
     else:
         words = []

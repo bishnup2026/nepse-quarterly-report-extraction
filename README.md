@@ -166,6 +166,44 @@ python examples/run_local.py download
 
 ## Quick start
 
+## NEPSE report image batch extraction
+
+The `examples/batch_extract_reports.py` command extracts every detected table
+from images in a folder. It writes one UTF-8 CSV beside each image, with
+`_table_01`, `_table_02`, etc. added when an image contains multiple tables.
+
+```bash
+# Windows
+python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction"
+
+# Include subfolders
+python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction" --recursive
+```
+
+Install the advanced OCR languages before processing Nepali reports:
+
+```bash
+tesseract --list-langs
+```
+
+Tesseract must list both `eng` and `nep`. On Ubuntu, Debian, or WSL:
+
+```bash
+sudo apt install tesseract-ocr tesseract-ocr-eng tesseract-ocr-nep
+```
+
+Nepali-to-English translation is optional and uses Argos offline models:
+
+```bash
+python -m pip install -e ".[translation]"
+argospm install translate-ne_en
+python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction"
+```
+
+Set `NEPSE_TRANSLATOR=none` or pass `--no-translate` to leave Nepali text
+unchanged. Numbers, currency symbols, percentages, and punctuation are protected
+from translation so financial values remain as printed.
+
 ### Read tables from an image
 
 A sample image ships in `examples/sample.png` — try it right away:

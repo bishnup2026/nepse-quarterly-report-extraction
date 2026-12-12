@@ -37,6 +37,10 @@ dependencies = [
 [project.optional-dependencies]
 gpu = ["onnxruntime-gpu>=1.20"]
 dev = ["pytest>=8.0"]
+translation = [
+    "argostranslate>=1.9",
+    "deep-translator>=1.11",
+]
 
 [project.scripts]
 ae3-tl = "ae3_tl.serve.cli:main"
