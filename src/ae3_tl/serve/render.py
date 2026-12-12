@@ -40,6 +40,10 @@ def grid(cells: Sequence[dict], rows: int, columns: int) -> list[list[str]]:
     return out
 
 
+def has_text(grid_values: Sequence[Sequence[str]]) -> bool:
+    return any(value.strip() for row in grid_values for value in row)
+
+
 def to_markdown(cells: Sequence[dict], rows: int, columns: int) -> str:
     if not rows or not columns:
         return ""

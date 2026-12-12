@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from ae3_tl.translate import contains_nepali, translate_preserving_numbers
+from ae3_tl.serve.render import has_text
 
 
 def test_contains_nepali():
@@ -24,3 +25,8 @@ def test_numbers_and_symbols_are_preserved():
     assert "१२३,४५६" in result
     assert "रु." in result
     assert "५%" in result
+
+
+def test_empty_table_is_not_treated_as_extracted_text():
+    assert not has_text([["", "  "], [""]])
+    assert has_text([["", " २,५०० "]])
