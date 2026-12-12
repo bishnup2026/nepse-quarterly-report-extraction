@@ -12,6 +12,7 @@ from ae3_tl.report_metadata import (
     report_filename,
 )
 from ae3_tl.security_reference import identify_security, load_security_reference
+from ae3_tl.table_quality import assess_table_quality
 
 
 def test_contains_nepali():
@@ -149,3 +150,19 @@ def test_security_reference_finds_symbol_in_ocr_name(tmp_path):
     assert metadata["symbol"] == "CREST"
     assert metadata["quarter"] == "Q1"
     assert metadata["fiscal_year"] == "082-083"
+
+
+def test_quality_guard_rejects_fragment_only_tables():
+    result = assess_table_quality([[
+        ["Audited", "AfthgendofTmmediate", "Quarter"],
+    ]])
+    assert result["passed"] is False
+
+
+def test_quality_guard_accepts_populated_financial_table():
+    result = assess_table_quality([[
+        ["Particulars", "Current Year", "Previous Year"],
+        ["Premium income", "1,234,567", "1,111,222"],
+        ["Net profit", "234,567", "200,000"],
+    ]])
+    assert result["passed"] is True

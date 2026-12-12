@@ -1,0 +1,412 @@
+﻿SN,Name ,Symbol ,Status ,Sector ,Instrument ,Email,Website
+1,Nabil Bank Limited,NABIL,Active,Commercial Banks,Equity,company.affairs@nabilbank.com,www.nabilbank.com
+2,Nepal Investment Mega Bank Limited,NIMB,Active,Commercial Banks,Equity,info@nimb.com.np,http://www.nimb.com.np
+3,Standard Chartered Bank Limited,SCB,Active,Commercial Banks,Equity,Legal.Nepal@sc.com,www.sc.com/np
+4,Himalayan Bank Limited,HBL,Active,Commercial Banks,Equity,legal@himalayanbank.com,https://www.himalayanbank.com
+5,Nepal SBI Bank Limited,SBI,Active,Commercial Banks,Equity,cs@nsbl.com.np,https://nsbl.statebank
+6,Everest Bank Limited,EBL,Active,Commercial Banks,Equity,sharedept@ebl.com.np,www.everestbankltd.com
+7,NIC Asia Bank Ltd.,NICA,Active,Commercial Banks,Equity,nica.nots@nicasiabank.com,www.nicasiabank.com
+8,Machhapuchhre Bank Limited,MBL,Active,Commercial Banks,Equity,machbank@mbl.com.np,http://www.machbank.com
+9,Laxmi Sunrise Bank Limited,LSL,Active,Commercial Banks,Equity,piyush.aryal@laxmisunrise.com,www.laxmisunrise.com
+10,Kumari Bank Limited,KBL,Active,Commercial Banks,Equity,info@kumaribank.com,http://www.kumaribank.com
+11,Siddhartha Bank Limited,SBL,Active,Commercial Banks,Equity,laxman.ghimire@sbl.com.np,www.siddharthabank.com
+12,Soaltee Hotel Limited,SHL,Active,Hotels And Tourism,Equity,lbkhatri@soaltee.com.np,http://www.soalteehotel.com
+13,Taragaon Regency Hotel Limited,TRH,Active,Hotels And Tourism,Equity,info@taragaon.com,
+14,Oriental Hotels Limited,OHL,Active,Hotels And Tourism,Equity,legal@radkat.com.np,
+15,National Hydro Power Company Limited,NHPC,Active,Hydro Power,Equity,info@nhpcl.com,
+16,Butwal Power Company Limited,BPCL,Active,Hydro Power,Equity,hari.budhathoki@bpc.com.np,http://www.bpc.com.np
+17,Chilime Hydropower Company Limited,CHCL,Active,Hydro Power,Equity,info@chilime.com.np,www.chilime.com.np
+18,Salt Trading Corporation,STC,Active,Tradings,Equity,legalstcnepal@gmail.com,www.stcnepal.com
+19,Bishal Bazar Company Limited,BBC,Active,Tradings,Equity,info@bishalbazar.com.np,
+20,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,NUBL,Active,Microfinance,Equity,jagya.panta@nirdhan.com.np,www.nirdhan.com.np
+21,Chhimek Laghubitta Bittiya Sanstha Limited,CBBL,Active,Microfinance,Equity,info@chhimekbank.org.np,www.chhimekbank.org
+22,Deprosc Laghubitta Bittiya Sanstha Limited,DDBL,Active,Microfinance,Equity,info@deproscbank.com.np,www.deproscbank.com.np
+23,Sanima Bank Limited,SANIMA,Active,Commercial Banks,Equity,sanima@sanimabank.com,www.sanimabank.com
+24,Narayani Development Bank Limited,NABBC,Active,Development Banks,Equity,info@ndbl.com.np,www.ndbl.com.np
+25,Nepal Insurance Co. Ltd.,NICL,Active,Non Life Insurance,Equity,nic@nepalinsurance.com.np,www.nepalinsurance.com.np
+26,Rastriya Beema Company Limited,RBCL,Active,Non Life Insurance,Equity,info@rbcl.gov.np,
+27,National Life Insurance Co. Ltd.,NLICL,Active,Life Insurance,Equity,info@nationallife.com.np,www.nationallife.com.np
+28,Himalayan Everest Insurance Limited,HEI,Active,Non Life Insurance,Equity,subindra.shrestha@hei.com.np,
+29,United Ajod Insurance Limited,UAIL,Active,Non Life Insurance,Equity,info@uail.com.np,www.unitedajodinsurance.com
+30,Siddhartha Premier Insurance Limited,SPIL,Active,Non Life Insurance,Equity,premier@picl.com.np,
+31,Neco Insurance Limited,NIL,Active,Non Life Insurance,Equity,info@neco.com.np,http://www.neco.com.np
+32,Prabhu Insurance Ltd.,PRIN,Active,Non Life Insurance,Equity,info@prabhuinsurance.com,http://www.prabhuinsurance.com
+33,Sagarmatha Lumbini Insurance Co. Limited,SALICO,Active,Non Life Insurance,Equity,bishow.ad@sagarmathainsurance.com.np,
+34,IGI Prudential insurance Limited,IGI,Active,Non Life Insurance,Equity,compliance@iginepal.com,http://www.igiprudential.com
+35,Nepal Life Insurance Co. Ltd.,NLIC,Active,Life Insurance,Equity,info@nepallife.com.np,www.nepallife.com.np
+36,Life Insurance Corporation (Nepal) Limited,LICN,Active,Life Insurance,Equity,cs@licnepal.com.np,http://www.licnepal.com.np
+37,Shikhar Insurance Co. Ltd.,SICL,Active,Non Life Insurance,Equity,info@shikharinsurance.com,http://www.shikharinsurance.com
+38,Nepal Finance Ltd.,NFS,Active,Finance,Equity,info@nepalfinance.com.np,www.nepalfinancelimited.com.np
+39,Bottlers Nepal (Balaju) Limited,BNL,Active,Manufacturing And Processing,Equity,prburma@coca-cola.com.np,
+40,Nepal Lube Oil Limited,NLO,Active,Manufacturing And Processing,Equity,subash.acharya@nepallubeoil.com,www.nepallubeoil.com
+41,Gurkhas Finance Ltd.,GUFL,Active,Finance,Equity,yan.rai@gurkhasfinance.com.np,www.gurkhasfinance.com.np
+42,Citizen Investment Trust,CIT,Active,Investment,Equity,cit.cmkt@gmail.com,nlk.org.np
+43,Bottlers Nepal (Terai) Limited,BNT,Active,Manufacturing And Processing,Equity,investorrelations@coca-cola.com.np,
+44,Unilever Nepal Limited,UNL,Active,Manufacturing And Processing,Equity,unl.shareholdersconnect@unilever.com,https://www.unilevernepal.com/
+45,Best Finance Company Ltd.,BFC,Active,Finance,Equity,info@bestfinance.com.np,www.bestfinance.com.np
+46,Goodwill Finance Limited,GFCL,Active,Finance,Equity,info@goodwill.net.np,https://goodwillfinance.com.np/
+47,Himalayan Distillery Limited,HDL,Active,Manufacturing And Processing,Equity,info@himalayandistillery.com,https://himalayandistillery.com/
+48,Pokhara Finance Ltd.,PFL,Active,Finance,Equity,info@pokharafinance.com.np,
+49,NMB Bank Limited,NMB,Active,Commercial Banks,Equity,pramod.dahal@nmb.com.np,http://www.nmb.com.np
+50,Shree Investment Finance Co. Ltd.,SIFC,Active,Finance,Equity,info@shreefinance.com.np,http://www.shreefinance.com.np
+51,Central Finance Co. Ltd.,CFCL,Active,Finance,Equity,info@centralfinance.com.np,
+52,Janaki Finance Company Limited,JFL,Active,Finance,Equity,info@jfcjanakpur.com,
+53,Prabhu Bank Limited,PRVU,Active,Commercial Banks,Equity,amit.bhandari@prabhubank.com,
+54,Guheshowori Merchant Bank & Finance Co. Ltd.,GMFIL,Active,Finance,Equity,compliance@gmbf.com.np,www.gmbf.com.np
+55,Swabalamban Laghubitta Bittiya Sanstha Limited,SWBBL,Active,Microfinance,Equity,finance@swbbl.com.np,www.swbbl.com.np
+56,ICFC Finance Limited,ICFC,Active,Finance,Equity,nepsereport@icfcbank.com,www.icfc.com.np
+57,Excel Development Bank Ltd.,EDBL,Active,Development Banks,Equity,info@edb.com.np,
+58,Nepal Doorsanchar Company Limited,NTC,Active,Others,Equity,cs.nt@ntc.net.np,www.ntc.net.np
+59,Progressive Finance Limited,PROFL,Active,Finance,Equity,info@pfltd.com.np,http://www.pfltd.com.np
+60,Global IME Bank Limited,GBIME,Active,Commercial Banks,Equity,nlisting@gibl.com.np,http://www.globalimebank.com
+61,Citizens Bank International Limited,CZBIL,Active,Commercial Banks,Equity,pramesh.kayastha@ctznbank.com,www.ctznbank.com
+62,Prime Commercial Bank Ltd.,PCBL,Active,Commercial Banks,Equity,santosh.baral@pcbl.com.np,www.primebank.com.np
+63,Lumbini Bikas Bank Ltd.,LBBL,Active,Development Banks,Equity,info@lumbinibikasbank.com,www.lumbinibikasbank.com
+64,Arun Valley Hydropower Development Co. Ltd.,AHPC,Active,Hydro Power,Equity,arunvalley2054@gmail.com,https://arunhydro.com.np
+65,Miteri Development Bank Limited,MDB,Active,Development Banks,Equity,info@miteribank.com.np,http://www.miteribank.com.np
+66,Asian Life Insurance Co. Limited,ALICL,Active,Life Insurance,Equity,asianlife@asianlife.com.np,www.asianlife.com.np
+67,Himalayan Life Insurance Limited,HLI,Active,Life Insurance,Equity,ishwar@himalayanlife.com.np,
+68,Nerude Mirmire Laghubitta Bittiya Sanstha Limited,NMLBBL,Active,Microfinance,Equity,info@nerudemirmire.com.np,https://www.nerudemirmire.com.np
+69,Agricultural Development Bank Limited,ADBL,Active,Commercial Banks,Equity,cs@adbl.gov.np,
+70,Mahalaxmi Bikas Bank Ltd.,MLBL,Active,Development Banks,Equity,listing@mahalaxmi.com.np,http://www.mahalaxmibank.com
+71,SuryaJyoti Life Insurance Company Limited,SJLIC,Active,Life Insurance,Equity,it@suryalife.com,
+72,Garima Bikas Bank Limited,GBBL,Active,Development Banks,Equity,info@garimabank.com.np,www.garimabank.com.np
+73,Jyoti Bikas Bank Limited,JBBL,Active,Development Banks,Equity,krishna.oasti@jbbl.com.np,
+74,Corporate Development Bank Limited,CORBL,Active,Development Banks,Equity,info@corporatebank.com.np,
+75,Kamana Sewa Bikas Bank Limited,KSBBL,Active,Development Banks,Equity,pranay.tuladhar@kamanasewabank.com,https://www.kamanasewabank.com/
+76,Multipurpose Finance Company Limited,MPFL,Active,Finance,Equity,mfclfin43@gmail.com,
+77,Shangrila Development Bank Ltd.,SADBL,Active,Development Banks,Equity,info@shangrilabank.com,www.shangrilabank.com
+78,Shine Resunga Development Bank Ltd.,SHINE,Active,Development Banks,Equity,info@srdb.com.np,https://srdb.com.np/
+79,Muktinath Bikas Bank Ltd.,MNBBL,Active,Development Banks,Equity,info@muktinathbank.com.np,
+80,First Micro Finance Laghubitta Bittiya Sanstha Limited,FMDBL,Active,Microfinance,Equity,bijay@fmdb.com.np,www.fmdb.com.np
+81,Manjushree Finance Ltd.,MFIL,Active,Finance,Equity,info@manjushreefinance.com.np,manjushreefinance.com.np
+82,Nepal Bank Limited,NBL,Active,Commercial Banks,Equity,nbl.bodoffice@nepalbank.com.np,www.nepalbank.com.np
+83,Swarojgar Laghubitta Bittiya Sanstha Ltd.,SLBBL,Active,Microfinance,Equity,info@slbbl.com.np,www.slbbl.com.np
+84,NLG Insurance Company Ltd.,NLG,Active,Non Life Insurance,Equity,manoj.shrestha@nlgi.com.np,
+85,Sindhu Bikash Bank Ltd,SINDU,Active,Development Banks,Equity,info@sindhubank.com.np,
+86,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,SKBBL,Active,Microfinance,Equity,info@skbbl.com.np,http://www.skbbl.com.np
+87,Grameen Bikas Laghubitta Bittiya Sanstha Ltd.,GBLBS,Active,Microfinance,Equity,info@gblbs.com.np,http://www.grameenbanknepal.com
+88,Reliance Finance Ltd.,RLFL,Active,Finance,Equity,loginnepse@reliancenepal.com.np,
+89,Sanima Mai Hydropower Ltd.,SHPC,Active,Hydro Power,Equity,sanimamai@sanimahydro.com,www.maihydro.com
+90,Kalika Laghubitta Bittiya Sanstha Ltd,KMCDB,Active,Microfinance,Equity,info@kalikabank.com.np,www.kalikabank.com.np
+91,Mithila LaghuBitta Bittiya Sanstha Limited,MLBBL,Active,Microfinance,Equity,mlboperationdepart@gmail.com,http://www.mldbank.com.np
+92,Ridi Power Company Limited,RIDI,Active,Hydro Power,Equity,sayikanepal@gmail.com,
+93,Laxmi Laghubitta Bittiya Sanstha Ltd.,LLBS,Active,Microfinance,Equity,company.secretary@laxmilaghu.com.np,https://laxmilaghu.com.np/
+94,Barun Hydropower Co. Ltd.,BARUN,Active,Hydro Power,Equity,barunhydro@gmail.com,
+95,Vijaya laghubitta Bittiya Sanstha Ltd.,VLBS,Active,Microfinance,Equity,vlbs@vlbs.com.np,https://vlbs.com.np
+96,Himalayan Laghubitta Bittiya Sanstha Limited,HLBSL,Active,Microfinance,Equity,info@himalayanlaghubitta.com,www.himalayanlaghubitta.com
+97,Matribhumi Lagubitta Bittiya Sanstha Limited,MATRI,Active,Microfinance,Equity,bakhat2034@gmail.com,https://matribhumimf.com.np/
+98,Janautthan Samudayic Laghubitta Bittya Sanstha Limited,JSLBB,Active,Microfinance,Equity,info@jucbank.com.np,
+99,Api Power Company Ltd.,API,Active,Hydro Power,Equity,apipowercompany@gmail.com,www.apipower.com.np
+100,NMB Microfinance Bittiya Sanstha Ltd.,NMBMF,Active,Microfinance,Equity,surya.thapa@nmbmicrofinance.com,http://www.cleanvillage.com.np
+101,Global IME Laghubitta Bittiya Sanstha Ltd.,GILB,Active,Microfinance,Equity,info@gilb.com.np,http://www.gilb.com.np
+102,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,SWMF,Active,Microfinance,Equity,pramesh.acharya@swmfi.com.np,www.swmfi.com.np
+103,Mero Microfinance Bittiya Sanstha Ltd.,MERO,Active,Microfinance,Equity,meromicrofinance@gmail.com,www.meromicrofinance.com
+104,Hydorelectricity Investment and Development Company Ltd,HIDCL,Active,Investment,Equity,info@hidcl.org.np,www.hidcl.org.np
+105,Ngadi Group Power Ltd.,NGPL,Active,Hydro Power,Equity,nyadigroup06@gmail.com,ngpl.com.npl
+106,Green Development Bank Ltd.,GRDBL,Active,Development Banks,Equity,info@greenbank.com.np,http://greenbank.com.np/
+107,National Laghubitta Bittiya Sanstha Limited,NMFBS,Active,Microfinance,Equity,hofficenmfbs@gmail.com,http://www.nationalmicrofinance.com.np
+108,RSDC Laghubitta Bittiya Sanstha Ltd.,RSDC,Active,Microfinance,Equity,info@rsdcmf.com,www.rsdcmf.com
+109,Khanikhola Hydropower Co. Ltd.,KKHC,Active,Hydro Power,Equity,khanikhola.hpc@gmail.com,www.kkhcl.com.np
+110,Dibyashwori Hydropower Ltd.,DHPL,Active,Hydro Power,Equity,dibyashwarihydropower@gmail.com,
+111,Arun Kabeli Power Ltd.,AKPL,Active,Hydro Power,Equity,arunkabeli@gmail.com,
+112,Forward Microfinance Laghubitta Bittiya Sanstha Limited,FOWAD,Active,Microfinance,Equity,info@forwardmfbank.com.np,www.forwardmfbank.com.np
+113,Synergy Power Development Ltd.,SPDL,Active,Hydro Power,Equity,email.synergy@gmail.com,www.synergyhydro.com
+114,United Modi Hydropower Ltd.,UMHL,Active,Hydro Power,Equity,unitedmodi@ntc.net.np,www.umh.com.np
+115,Samata Gharelu Laghubitta Bittiya Sanstha Limited,SMATA,Active,Microfinance,Equity,samata@samata.org.np,www.samata.org.np
+116,Chhyangdi Hydropower Ltd.,CHL,Active,Hydro Power,Equity,chhyangdihydropowerltd@gmail.com,
+117,Himalayan Power Partner Ltd.,HPPL,Active,Hydro Power,Equity,hpphydro.binaya@gmail.com,http://www.hpp.com.np
+118,Mahuli Laghubitta Bittiya Sanstha Limited,MSLB,Active,Microfinance,Equity,saroj.singh@mslbsl.com.np,mslbsl.com.np
+119,Nepal Hydro Developers Ltd.,NHDL,Active,Hydro Power,Equity,info@charnawathihydro.com,www.charnawatihydro.com
+120,Support Microfinance Bittiya Sanstha Ltd.,SMB,Active,Microfinance,Equity,smicrofinance7@gmail.com,https://supportmicrofinance.com.np/
+121,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,USLB,Active,Microfinance,Equity,gwagle99@gmail.com,https://unnatislbs.com.np
+122,Radhi Bidyut Company Ltd,RADHI,Active,Hydro Power,Equity,info@radhibidyut.com.np,www.radhibidyut.com.np
+123,Nadep Laghubittiya bittya Sanstha Ltd.,NADEP,Active,Microfinance,Equity,nadeplaghubitta@gmail.com,
+124,Panchakanya Mai Hydropower Ltd,PMHPL,Active,Hydro Power,Equity,panchakanyamai@gmail.com,
+125,Kalika power Company Ltd,KPCL,Active,Hydro Power,Equity,daraudikalikahydro@gmail.com,www.kalikapower.com.np
+126,Ankhu Khola Jalvidhyut Company Ltd,AKJCL,Active,Hydro Power,Equity,ankhukhola@yahoo.com,www.aankhukholahydropower.com.np
+127,Joshi Hydropower Development Company Ltd,JOSHI,Active,Hydro Power,Equity,joshihydropowerdev@gmail.com,https://jhdc.com.np/
+128,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,ACLBSL,Active,Microfinance,Equity,aarambhachautari@gmail.com,www.aarambhachautari.com
+129,Upper Tamakoshi Hydropower Ltd,UPPER,Active,Hydro Power,Equity,office@utkhpl.org.np,www.tamakhosihydro.org.np
+130,Samudayik Laghubitta Bittiya Sanstha Limited,SLBSL,Active,Microfinance,Equity,info@slbsl.com.np,www.slbsl.com.np
+131,Ghalemdi Hydro Limited,GHL,Active,Hydro Power,Equity,info@ghalemdi.com,www.ghalemdi.com
+132,Asha Laghubitta Bittiya Sanstha Ltd,ALBSL,Active,Microfinance,Equity,info@ashamicrofinance.com.np,www.ashamicrofinance.com.np
+133,SHIVAM CEMENTS LTD,SHIVM,Active,Manufacturing And Processing,Equity,info@shivamcement.com,www.shivamcement.com
+134,UNIVERSAL POWER COMPANY LTD,UPCL,Active,Hydro Power,Equity,universal2067@gmail.com,www.universalpowercompany.com.np
+135,Mountain Hydro Nepal Limited,MHNL,Active,Hydro Power,Equity,mountainhydronepal@gmail.com,www.mountainhydronepal.com.np
+136,Panchthar Power Compant Limited,PPCL,Active,Hydro Power,Equity,ppchewa@gmail.com,www.ppcl.com.np
+137,Ganapati Laghubitta Bittiya Sanstha Limited,GMFBS,Active,Microfinance,Equity,ganapati.micro@gmail.com,www.ganapatimicro.com.np
+138,Himalaya Urja Bikas Company Limited,HURJA,Active,Hydro Power,Equity,himalayaurja@gmail.com,www.himalurja.com
+139,Gurans Laghubitta Bittiya Sanstha Limited,GLBSL,Active,Microfinance,Equity,info@glbsl.com.np,www.glbsl.com.np
+140,Swabhimaan Laghubitta Bittiya Sanstha Limited,SMFBS,Active,Microfinance,Equity,info@swabhimaanlaghubitta.com.np,www.swabhimaanmicrofinance.com
+141,Union Hydropower Limited,UNHPL,Active,Hydro Power,Equity,unionhppl@gmail.com,www.unionhydropower.com.np
+142,Infinity Laghubitta Bittiya Sanstha Limited,ILBS,Active,Microfinance,Equity,ilbslfinance@gmail.com,www.infinitylbsl.com.np
+143,RASUWAGADHI HYDROPOWER COMPANY LIMITED,RHPL,Active,Hydro Power,Equity,neupane.nar@gmail.com,www.rghpcl.com.np
+144,SANJEN JALAVIDHYUT COMPANY LIMITED,SJCL,Active,Hydro Power,Equity,sanjenhcl@gmail.com,www.sjcl.com.np
+145,Saptakoshi Development Bank Ltd,SAPDBL,Active,Development Banks,Equity,info@skdbl.com.np,www.skdbl.com.np
+146,Himal Dolakha Hydropower Company Limited,HDHPC,Active,Hydro Power,Equity,hydrohimaldolakha@gmail.com,www.himaldolakhahydro.com
+147,Nepal Reinsurance Company Limited,NRIC,Active,Others,Equity,nepalre@ntc.net.np,www.nepalre.com.np
+148,NIC ASIA Laghubitta Bittiya Sanstha Limited,NICLBSL,Active,Microfinance,Equity,deepit.shrestha@nicasialaghubitta.com,www.nicasialaghubitta.com
+149,Sampada Laghubitta Bittiya Sanstha Limited,SMPDA,Active,Microfinance,Equity,laxman.paudel@sampadalaghubitta.com.np,https://www.sampadalaghubitta.com.np/
+150,NRN Infrastructure and Development Limited,NRN,Active,Investment,Equity,nrn@nrnil.com,www.nrnil.com
+151,Liberty Energy Company Limited,LEC,Active,Hydro Power,Equity,liberty@libertyenergy.com.np,www.libertyenergy.com.np
+152,Shiva Shree Hydropower Ltd,SSHL,Active,Hydro Power,Equity,shivashreehydropowerltd@gmail.com,www.shivashreehdyro.com
+153,Sanima GIC Insurance Limited,SGIC,Active,Non Life Insurance,Equity,info@sgic.com.np,www.sgic.com.np
+154,Mountain Energy Nepal Limited,MEN,Active,Hydro Power,Equity,rajendra.sharma@mountainenergy.com.np,www.mountainenergy.com.np
+155,United IDI Mardi RB Hydropower Limited.,UMRH,Active,Hydro Power,Equity,unitedidimardi7mw@gmail.com,www.idimardihydro.com.np
+156,Prabhu Mahalaxmi Life Insurance Limited,PMLI,Active,Life Insurance,Equity,kishor.lamichhane@pmlil.com,www.pmlil.com
+157,Chandragiri Hills Limited,CGH,Active,Hotels And Tourism,Equity,jhalak.sharma@chandragirihills.com,www.chandragirihills.com
+158,Nepal Infrastructure Bank Limited,NIFRA,Active,Investment,Equity,jeeva.sapkota@nifrabank.com,https://www.nifrabank.com
+159,GreenLife Hydropower Limited,GLH,Active,Hydro Power,Equity,nepalgreenlife@gmail.com,www.greenlifehydropower.com.np
+160,Mahila Lagubitta Bittiya Sanstha Limited,MLBSL,Active,Microfinance,Equity,mlbsl.nepal@gmail.com,www.mlbsl.com.np
+161,Singati Hydro Energy Limited,SHEL,Active,Hydro Power,Equity,shehydro@gmail.com,www.singatihydro.com
+162,Ru Ru Jalbidhyut Pariyojana Limited,RURU,Active,Hydro Power,Equity,contact@ruruhydro.com,www.ruruhydro.com
+163,CEDB Holdings Limited,CHDC,Active,Investment,Equity,chf@chf.com.np,www.chdc.com.np
+164,Jeevan Bikas Laghubitta Bittya Sanstha Ltd,JBLB,Active,Microfinance,Equity,info@jeevanbikasmf.com,www.jeevanbikasmf.com
+165,Sanima Reliance Life Insurance Limited,SRLI,Active,Life Insurance,Equity,info@sanimareliancelife.com,www.sanimareliancelife.com
+166,Mailung Khola Jal Vidhyut Company Limited,MKJC,Active,Hydro Power,Equity,mailung.mkjc@gmail.com,www.mailunhkhola.com.np
+167,Manushi Laghubitta Bittiya Sanstha Limited,MLBS,Active,Microfinance,Equity,info@manushilbs.com.np,https://www.manushilbs.com
+168,Sahas Urja Limited,SAHAS,Active,Hydro Power,Equity,surja@sahasurja.com,www.sahasurja.com
+169,Terhathum Power Company Limited,TPC,Active,Hydro Power,Equity,terathumpc@gmail.com,http://terhathumpower.com/
+170,Samling Power Company Limited,SPC,Active,Hydro Power,Equity,info@spcl.com.np,spcl.com.np
+171,Nyadi Hydropower Limited,NYADI,Active,Hydro Power,Equity,nhl@nhl.com.np,www.nhl.com.np
+172,Madhya Bhotekoshi Jalavidyut Company Limited,MBJC,Active,Hydro Power,Equity,admin@mbjcl.com.np,www.mbjcl.com.np
+173,Buddha Bhumi Nepal Hydropower Company Limited,BNHC,Active,Hydro Power,Equity,info@buddhabhumi.com,buddhabhuminepalhydro.com.np
+174,Emerging Nepal Limited,ENL,Active,Investment,Equity,mail@emergingnep.com,https://www.emergingnep.com
+175,NESDO Sambridha Laghubitta Bittiya Sanstha Limited,NESDO,Active,Microfinance,Equity,nesdosmfi@gmail.com,https://slbs.nesdonepal.org
+176,Green Ventures Limited,GVL,Active,Hydro Power,Equity,frontdesk@trivenihydro.com,www.greenventuresnepal.com
+177,Balephi Hydropower Limited,BHL,Active,Hydro Power,Equity,info@balephihydro.com,www.balephihydro.com
+178,Upakar Laghubitta Bittiya Sanstha Limited,ULBSL,Active,Microfinance,Equity,upakar.banke1@gmail.com,www.ulbsl.com.np
+179,CYC Nepal Laghubitta Bittiya Sanstha Limited,CYCL,Active,Microfinance,Equity,info@cycnlbsl.org.np,www.cycnlbsl.org.np
+180,River Falls Power Limited,RFPL,Active,Hydro Power,Equity,riverfallshydropower@gmail.com,www.riverfallshydro.com.np
+181,Dordi Khola Jal Bidyut Company Limited,DORDI,Active,Hydro Power,Equity,info@dordikhola.com.np,www.dordikhola.com.np
+182,Bindhyabasini Hydropower Development Company Limited,BHDC,Active,Hydro Power,Equity,info.bhdc@rmgroup.com.np,https://bindhyabasinihydro.com.np
+183,Himalayan Hydropower Limited,HHL,Active,Hydro Power,Equity,himalayanhydro2021@gmail.com,www.hhpl.com.np
+184,Upper Hewakhola Hydropower Company Limited,UHEWA,Active,Hydro Power,Equity,upperhewahpc@gmail.com,upperhewahpc.com.np
+185,Swet-Ganga Hydropower & Construction Limited,SGHC,Active,Hydro Power,Equity,sghcl@sanimahydro.com,www.swetgangahydropower.com
+186,Mandakini Hydropower Limited,MHL,Active,Hydro Power,Equity,mandakini.hydropower@gmail.com,www.mandakinihydro.com.np
+187,Upper Solu Hydro Electric Company Limited,USHEC,Active,Hydro Power,Equity,ushec@info.com.np,www.ushec.com.np
+188,Rapti Hydro And General Construction Limited,RHGCL,Active,Hydro Power,Equity,info@raptihydro.com.np,www.raptihydro.com.np
+189,Aviyan Laghubitta Bittiya Sanstha Limited,AVYAN,Active,Microfinance,Equity,aviyanlaghu@gmail.com,https://www.aviyanlaghubitta.com/
+190,Sayapatri Hydropower Limited,SPHL,Active,Hydro Power,Equity,sayapatrihydropowerlimited@gmail.com,www.sayapatrihydropowerlimited.com
+191,People's Power Limited,PPL,Active,Hydro Power,Equity,peoplespowerltd@gmail.com,www.peoplespower.com.np
+192,Dhaulagiri Laghubitta Bittiya Sanstha Limited,DLBS,Active,Microfinance,Equity,dlbsbank.headoffice@gmail.com,www.dhaulagiribank.com
+193,Sikles Hydropower Limited,SIKLES,Active,Hydro Power,Equity,sikleshydro13mw@gmail.com,www.sikleshydro.com.np
+194,Eastern Hydropower Limited,EHPL,Active,Hydro Power,Equity,pikhuwakhola5@gmail.com,www.ehpl.com.np
+195,Shrijanshil Laghubitta Bittiya Sanstha Limited,SHLB,Active,Microfinance,Equity,info@shrijanshil.com.np,www.shrijanshil.org
+196,Peoples Hydropower Company Limited,PHCL,Active,Hydro Power,Equity,peoples.hydro5@gmail.com,https://peopleshydro.com.np/
+197,Barahi Hydropower Public Limited,BHPL,Active,Hydro Power,Equity,bhpl.acc@gmail.com,www.barahihydropower.com.np
+198,Unique Nepal Laghubitta Bittiya Sanstha Limited,UNLB,Active,Microfinance,Equity,info@unlbsl.com.np,https://uniquenepalmicrofinance.com.np
+199,Super Madi Hydropower Limited,SMHL,Active,Hydro Power,Equity,supermadihydro@gmail.com,www.supermadihydro.com.np
+200,Shuvam Power Limited,SPL,Active,Hydro Power,Equity,shuvampower@gmail.com,www.shuvamhydro.com.np
+201,Super Mai Hydropower Limited,SMH,Active,Hydro Power,Equity,supermaihydropower@gmail.com,www.supermaihydro.com.np
+202,Maya Khola Hydropower Company Limited,MKHC,Active,Hydro Power,Equity,dpshresths@gmail.com,www.mkhpcl.com.np
+203,Asian Hydropower Limited,AHL,Active,Hydro Power,Equity,info@asianhydro.com.np,https://asianhydro.com.np/
+204,Kalinchowk Darshan Limited,KDL,Active,Hotels And Tourism,Equity,darshankalinchowk@gmail.com,www.kalinchowkdarshan.com.np
+205,Sanima Middle Tamor Hydropower Limited,TAMOR,Active,Hydro Power,Equity,middletamor@sanimahydro.com,https://middletamor.com/
+206,Molung Hydropower Company Limited,MHCL,Active,Hydro Power,Equity,molung.office@gmail.com,www.molunghydropwer.com.np
+207,Sagarmatha Jalabidhyut Company Limited,SMJC,Active,Hydro Power,Equity,sagarmathahydropower@gmail.com,https://sagarmathajbc.com.np
+208,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,ANLB,Active,Microfinance,Equity,aatmanirbhar2076@gmail.com,https://aatmanirbhar.com.np
+209,Makar Jitumaya Suri Hydropower Limited,MAKAR,Active,Hydro Power,Equity,mjs.hydropower2065@gmail.com,www.mjshydropower.com.np
+210,Mai Khola Hydropower Limited,MKHL,Active,Hydro Power,Equity,maikholahydro@gmail.com,https://maikholahydropower.com.np
+211,Dolti Power Company Limited,DOLTI,Active,Hydro Power,Equity,info@doltipower.com.np,www.doltipower.org.np
+212,Bhugol Energy Development Company Limited,BEDC,Active,Hydro Power,Equity,energy.bhugol@gmail.com,www.bedc.com.np
+213,City Hotel Limited,CITY,Active,Hotels And Tourism,Equity,info@cityhotel.com.np,https://cityhotel.com.np/
+214,Menchhiyam Hydropower Limited,MCHL,Active,Hydro Power,Equity,menchhiyam@gmail.com,www.menchhiyamhydropower.com
+215,Ingwa Hydropower Limited,IHL,Active,Hydro Power,Equity,hydropoweringwa@gmail.com,www.ingwahydropowerltd.com.np
+216,Modi Energy Limited,MEL,Active,Hydro Power,Equity,info@modihydro.com,www.modihydro.com
+217,Rawa Energy Development Limited,RAWA,Active,Hydro Power,Equity,rawa.hydro@gmail.com,www.rawaenergy.com.np
+218,Nepal Republic Media Limited,NRM,Active,Others,Equity,info@nagariknews.com,www.nepalrepublicmedia.com
+219,IME Life Insurance Company Limited,ILI,Active,Life Insurance,Equity,info@imelifeinsurance.com,www.imelifeinsurance.com
+220,Upper Syange Hydropower Limited,USHL,Active,Hydro Power,Equity,upper.syange@gmail.com,www.uppersyange.com
+221,Ghorahi Cement Industry Limited,GCIL,Active,Manufacturing And Processing,Equity,enquiry@ghorahicement.com,www.ghorahicement.com.np
+222,Three Star Hydropower Limited,TSHL,Active,Hydro Power,Equity,sapsu2016@gmail.com,threestarhydro.com
+223,Kutheli Bukhari Small Hydropower Limited,KBSH,Active,Hydro Power,Equity,kuthelihydro@gmail.com,kuthelihydropower.com.np
+224,Reliable Nepal Life Insurance Limited,RNLI,Active,Life Insurance,Equity,share@reliablelife.com.np,https://reliablelife.com.np
+225,Sun Nepal Life Insurance Company Limited,SNLI,Active,Life Insurance,Equity,info@snlic.com.np,https://www.snlic.com.np/
+226,Manakamana Engineering Hydropower Limited,MEHL,Active,Hydro Power,Equity,hydromanakamana@gmail.com,www.hydromanakamana.com.np
+227,Upper Lohore Khola Hydropower Company Limited,ULHC,Active,Hydro Power,Equity,upperlohore.hydro@gmail.com,www.ulkhp.com
+228,Citizen Life Insurance Company Limited,CLI,Active,Life Insurance,Equity,info@citizenlifenepal.com,www.citizenlifenepal.com
+229,Mandu Hydropower Limited,MANDU,Active,Hydro Power,Equity,info@manduhydropower.com,www.manduhydropower.com
+230,Hathway Investment Nepal Limited,HATHY,Active,Investment,Equity,nepal.hathway@gmail.com,https://www.hathwaynepal.com.np/
+231,Bhagawati Hydropower Development Company Limited,BGWT,Active,Hydro Power,Equity,bhdcpokhara1@gmail.com,www.bhagawatihydro.com.np
+232,Mid Solu Hydropower Limited,MSHL,Active,Hydro Power,Equity,midsolu.hydropower@gmail.com,https://midsoluhydropower.com.np/
+233,Sonapur Minerals And Oil Limited,SONA,Active,Manufacturing And Processing,Equity,cfo@sonacement.com,www.sonacement.com
+234,Mathillo Mailun Khola Jalvidhyut Limited,MMKJL,Active,Hydro Power,Equity,mailung@sanimahydro.com,sanimamailung.com
+235,Trishuli Jal Vidhyut Company Limited,TVCL,Active,Hydro Power,Equity,tjvclshare2080@gmail.com,
+236,Vision Lumbini Urja Company Limited,VLUCL,Active,Hydro Power,Equity,urja@visionlumbini.com.np,www.visionlumbiniurja.com
+237,Muktinath Krishi Company Limited,MKCL,Active,Others,Equity,info@muktinathkrishi.com,www.muktinathkrishi.com
+238,Chirkhwa Hydropower Limited,CKHL,Active,Hydro Power,Equity,chirkhwa@gmail.com,www.chirkhwahpl.com
+239,Nepal Warehousing Company Limited,NWCL,Active,Others,Equity,info@nwcl.com.np,www.nwcl.com.np
+240,Himalayan Reinsurance Limited,HRL,Active,Others,Equity,contactus@himalayanre.com,www.himalayanre.com
+241,Sarbottam Cement Limited,SARBTM,Active,Manufacturing And Processing,Equity,info@sarbottamcement.com,www.sarbottamcement.com
+242,Guardian Micro Life Insurance Limited,GMLI,Active,Life Insurance,Equity,info@gmli.co,www.gmli.com.np
+243,Nepal Micro Insurance Company Limited,NMIC,Active,Non Life Insurance,Equity,info@nepalmicro.com,www.nepalmicro.com
+244,Crest Micro Life Insurance Limited,CREST,Active,Life Insurance,Equity,info@cmli.com.np,www.cmli.com.np
+245,Om Megashree Pharmaceuticals Limited,OMPL,Active,Manufacturing And Processing,Equity,info@ommegashreepharmaceuticals.com,www.ommegashreepharmaceuticals.com
+246,Pure Energy Limited,PURE,Active,Others,Equity,info@pureenergynepal.com,https://pureenergynepal.com/
+247,Trade Tower Limited,TTL,Active,Others,Equity,info@tradetower.com.np,
+248,Sanvi Energy Limited,SANVI,Active,Hydro Power,Equity,energysanvi513@gmail.com,www.sanvienergy.com
+249,Bikash Hydropower Company Limited,BHCL,Active,Hydro Power,Equity,uppermachhakhola@gmail.com,www.bikashhydro.com.np
+250,Him Star Urja Company Limited,HIMSTAR,Active,Hydro Power,Equity,urjahimstar@gmail.com,www.urjahimsta.com.np
+251,Mabilung Energy Limited,MABEL,Active,Hydro Power,Equity,mabilung@gmail.com,www.mabilung.com
+252,Daramkhola Hydro Energy Limited,DHEL,Active,Hydro Power,Equity,daramkholahydroenergy@gmail.com,https://daramkholahydro.com
+253,Sagar Distillery Limited,SAGAR,Active,Manufacturing And Processing,Equity,legal@sagardistilleries.com,www.sagardistilleries.com
+254,Swastik Laghubitta Bittiya Sanstha Limited,SWASTIK,Active,Microfinance,Equity,swastik.financeanditdepart@gmail.com,www.swastikmicrofinance.com
+255,Bungal Hydro Limited,BUNGAL,Active,Hydro Power,Equity,info.kghep@gmail.com,bungalhydro.com.np
+256,Bandipur Cablecar and Tourism Limited,BANDIPUR,Active,Hotels And Tourism,Equity,information@bandipurhill.com,www.bandipurhill.com
+257,Jhapa Energy Limited,JHAPA,Active,Others,Equity,solarpower@jhapaenergy.com.np,https://jhapaenergy.com.np/
+258,Shreenagar Agritech Industries Limited,SAIL,Active,Manufacturing And Processing,Equity,info@safnepal.com,www.safnepal.com
+259,SY Panel Nepal Limited,SYPNL,Active,Manufacturing And Processing,Equity,synepal34@gmail.com,https://synepal.com/about.php
+260,Salapa Bikas Bank Limited,SABBL,Active,Development Banks,Equity,info@salapabikasbank.com.np,www.salapabikasbank.com.np
+261,Reliance Spinning Mills Limited,RSML,Active,Manufacturing And Processing,Equity,info@reliancespinningnepal.com,https://www.reliancespinningnepal.com/
+262,Hotel Forest Inn Limited,HFIN,Active,Hotels And Tourism,Equity,legal.hfin@gmail.com,https://hotelforestinn.com.np/
+263,Solu Hydropower Limited,SOHL,Active,Hydro Power,Equity,info@soluhydro.com,www.soluhydro.com
+264,Bhujung Hydropower Limited,BJHL,Active,Hydro Power,Equity,bhujung.hydro@gmail.com,
+265,Super Khudi Hydropower Limited,SKHL,Active,Hydro Power,Equity,info@superkhudi.com.np,www.superkhudi.com.np
+266,Ridge Line Energy Limited,RLEL,Active,Hydro Power,Equity,info@ridgeline.com.np,www.ridgeline.com.np
+267,Suryakunda Hydro Electric Limited,SKHEL,Active,Hydro Power,Equity,info@suryakundahydro.com.np,www.suryakundahydro.com.np
+268,Shikhar power Development Limited,SIPD,Active,Hydro Power,Equity,shikhar.power71@gmail.com,shikharpower.com.np
+269,Palpa Cement Industries Limited,PCIL,Active,Manufacturing And Processing,Equity,info@rmcnepal.com,www.tansencement.com
+270,Kalinchock Hydropower Limited,KHPL,Active,Hydro Power,Equity,kalinchwokhydro@gmail.com,http://khpl.com.np
+271,Sopan Pharmaceuticals Limited,SOPL,Active,Manufacturing And Processing,Equity,info@sopanpharma.com,www.sopanpharma.com
+272,Appolo Hydropower Limited,APHL,Active,Hydro Power,Equity,buku.khola@gmail.com,www.appolohydro.com
+273,Yambaling Hydropower Limited,YMHL,Active,Hydro Power,Equity,yambaling@gmail.com,https://yambalinghydropower.com.np
+274,Taksar Pikhuwa Khola Hydropower Limited,TPKHL,Active,Hydro Power,Equity,taksarpikhuwahpp2017@gmail.com,tpkhp.com.np
+275,Snow Rivers Limited,SNORL,Active,Hydro Power,Equity,info@snowrivers.com.np,www.snowrivers.com.np
+276,Sanigad Hydro Limited,SGHL,Active,Hydro Power,Equity,hydrosanigad@gmail.com,https://sanigadhydro.com.np
+277,Kalanga Hydro Limited,KAHL,Active,Hydro Power,Equity,hydrokalanga@gmail.com,www.kalangahydro.com.np
+278,Everest Colour Limited,ECL,Active,Manufacturing And Processing,Equity,ecinepal@gmail.com,www.everestcolour.com
+279,Mount Everest Power Development Limited,MEPDL,Active,Hydro Power,Equity,mounteverestpower@gmail.com,www.mounteveresthydro.com
+280,Sarvottam Paints Industries Limited,SAPIL,Active,Manufacturing And Processing,Equity,sarvottampaintsnepal@gmail.com,www.sarvottampaints.com
+281,Beni Hydropower Project Limited,BENH,Active,Hydro Power,Equity,info.benihydro@gmail.com,https://benihydro.com.np/
+282,Sunrise Focused Equity Fund,SFEF,Active,Commercial Banks,Mutual Funds,,
+283,Sanima Middle Tamor Hydropower Limited,TAMOR,Active,Hydro Power,Equity,,
+284,Molung Hydropower Company Limited,MHCL,Active,Hydro Power,Equity,,
+285,Sagarmatha Jalabidhyut Company Limited,SMJC,Active,Hydro Power,Equity,,
+286,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,ANLB,Active,Microfinance,Equity,,
+287,Makar Jitumaya Suri Hydropower Limited,MAKAR,Active,Hydro Power,Equity,,
+288,Mai Khola Hydropower Limited,MKHL,Active,Hydro Power,Equity,,
+289,"Global IME Bank Debenture, 2084/85",GBILD84/85,Active,Debenture ,Non-Convertible Debentures,,
+290,Dolti Power Company Limited,DOLTI,Active,Hydro Power,Equity,,
+291,Bhugol Energy Development Company Limited,BEDC,Active,Hydro Power,Equity,,
+292,City Hotel Limited,CITY,Active,Hotels And Tourism,Equity,,
+293,Prabhu Smart Fund,PRSF,Active,Mutual Fund,Mutual Funds,,
+294,Menchhiyam Hydropower Limited,MCHL,Active,Hydro Power,Equity,,
+295,Ingwa Hydropower Limited,IHL,Active,Hydro Power,Equity,,
+296,10.30% Standard Chartered Bank Limited Debenture,SCBD,Active,Debenture ,Non-Convertible Debentures,,
+297,RBB Mutual Fund 2,RMF2,Active,Mutual Fund,Mutual Funds,,
+298,Modi Energy Limited,MEL,Active,Hydro Power,Equity,,
+299,NMB Debenture 10.75%-2089/90,NMBD89/90,Active,Debenture ,Non-Convertible Debentures,,
+300,Rawa Energy Development Limited,RAWA,Active,Hydro Power,Equity,,
+301,Siddhartha Investment Growth Scheme 3,SIGS3,Active,Commercial Banks,Mutual Funds,,
+302,Nepal Republic Media Limited,NRM,Active,Others,Equity,,
+303,IME Life Insurance Company Limited,ILI,Active,Life Insurance,Equity,,
+304,Citizens Super 30 Mutual Fund,C30MF,Active,Commercial Banks,Mutual Funds,,
+305,Upper Syange Hydropower Limited,USHL,Active,Hydro Power,Equity,,
+306,Ghorahi Cement Industry Limited,GCIL,Active,Manufacturing And Processing,Equity,,
+307,Three Star Hydropower Limited,TSHL,Active,Hydro Power,Equity,,
+308,11% Mahalaxmi Debenture 2089,MLBLD89,Active,Debenture ,Non-Convertible Debentures,,
+309,Kutheli Bukhari Small Hydropower Limited,KBSH,Active,Hydro Power,Equity,,
+310,11% L.B.B.L. Debenture 2089,LBBLD89,Active,Debenture ,Non-Convertible Debentures,,
+311,Laxmi Value Fund 2,LVF2,Active,Commercial Banks,Mutual Funds,,
+312,Reliable Nepal Life Insurance Limited,RNLI,Active,Life Insurance,Equity,,
+313,Sun Nepal Life Insurance Company Limited,SNLI,Active,Life Insurance,Equity,,
+314,Manakamana Engineering Hydropower Limited,MEHL,Active,Hydro Power,Equity,,
+315,Upper Lohore Khola Hydropower Company Limited,ULHC,Active,Hydro Power,Equity,,
+316,Citizen Life Insurance Company Limited,CLI,Active,Life Insurance,Equity,,
+317,9% Nepal SBI Bank Rinpatra 2089,SBID89,Active,Debenture ,Non-Convertible Debentures,,
+318,Mandu Hydropower Limited,MANDU,Active,Hydro Power,Equity,,
+319,Hathway Investment Nepal Limited,HATHY,Active,Investment,Equity,,
+320,Bhagawati Hydropower Development Company Limited,BGWT,Active,Hydro Power,Equity,,
+321,Mid Solu Hydropower Limited,MSHL,Active,Hydro Power,Equity,,
+322,Sonapur Minerals And Oil Limited,SONA,Active,Manufacturing And Processing,Equity,,
+323,Mathillo Mailun Khola Jalvidhyut Limited,MMKJL,Active,Hydro Power,Equity,,
+324,Trishuli Jal Vidhyut Company Limited,TVCL,Active,Hydro Power,Equity,,
+325,10% KBL Debenture 2090,KBLD90,Active,Debenture ,Non-Convertible Debentures,,
+326,Himalayan 80-20,H8020,Active,Commercial Banks,Mutual Funds,,
+327,Vision Lumbini Urja Company Limited,VLUCL,Active,Hydro Power,Equity,,
+328,Muktinath Krishi Company Limited,MKCL,Active,Others,Equity,,
+329,10% Citizens Bank Debenture 2090,CIZBD90,Active,Debenture ,Non-Convertible Debentures,,
+330,Chirkhwa Hydropower Limited,CKHL,Active,Hydro Power,Equity,,
+331,Nepal Warehousing Company Limited,NWCL,Active,Others,Equity,,
+332,Himalayan Reinsurance Limited,HRL,Active,Others,Equity,,
+333,NIC ASIA Growth Fund-2,NICGF2,Active,Commercial Banks,Mutual Funds,,
+334,9% Nabil Debenture 2087,NABILD87,Active,Debenture ,Non-Convertible Debentures,,
+335,Kumari Sabal Yojana,KSY,Active,Commercial Banks,Mutual Funds,,
+336,Sarbottam Cement Limited,SARBTM,Active,Manufacturing And Processing,Equity,,
+337,10% NIMB Debenture 2090,NIMBD90,Active,Debenture ,Non-Convertible Debentures,,
+338,NIBL Stable Fund,NIBLSTF,Active,Commercial Banks,Mutual Funds,,
+339,Muktinath Mutual Fund 1,MNMF1,Active,Development Banks,Mutual Funds,,
+340,Guardian Micro Life Insurance Limited,GMLI,Active,Life Insurance,Equity,,
+341,Garima Samriddhi Yojana,GSY,Active,Development Banks,Mutual Funds,,
+342,9% ICFC Finance Limited Debenture 2088,ICFCD88,Active,Debenture ,Non-Convertible Debentures,,
+343,Nepal Micro Insurance Company Limited,NMIC,Active,Non Life Insurance,Equity,,
+344,Crest Micro Life Insurance Limited,CREST,Active,Life Insurance,Equity,,
+345,NMB Hybrid Fund L- II,NMBHF2,Active,Commercial Banks,Mutual Funds,,
+346,Everest Bank Limited Debenture 2091,EBLD91,Active,Debenture ,Non-Convertible Debentures,,
+347,Om Megashree Pharmaceuticals Limited,OMPL,Active,Manufacturing And Processing,Equity,,
+348,MBL Equity Fund,MBLEF,Active,Commercial Banks,Mutual Funds,,
+349,Pure Energy Limited,PURE,Active,Others,Equity,,
+350,Reliable Samriddhi Yojana,RSY,Active,Life Insurance,Mutual Funds,,
+351,Nifra Green Energy Debenture 6% - 2088/89,NIFRAGED,Active,Debenture ,Non-Convertible Debentures,,
+352,Trade Tower Limited,TTL,Active,Others,Equity,,
+353,Sanvi Energy Limited,SANVI,Active,Hydro Power,Equity,,
+354,7% RBBL Debenture 2088,RBBD2088,Active,Debenture ,Non-Convertible Debentures,,
+355,7% NIC ASIA Debenture 2091,NICAD2091,Active,Debenture ,Non-Convertible Debentures,,
+356,Bikash Hydropower Company Limited,BHCL,Active,Hydro Power,Equity,,
+357,Global IME Sammunat Yojana -2,GBIMESY2,Active,Commercial Banks,Mutual Funds,,
+358,Him Star Urja Company Limited,HIMSTAR,Active,Hydro Power,Equity,,
+359,7.25% SBL Debenture 2091,SBLD2091,Active,Debenture ,Non-Convertible Debentures,,
+360,Shine Resunga Debenture,SHINED,Active,Debenture ,Non-Convertible Debentures,,
+361,Mabilung Energy Limited,MABEL,Active,Hydro Power,Equity,,
+362,7% Nepal SBI Bank Debenture 2090,SBID2090,Active,Debenture ,Non-Convertible Debentures,,
+363,HLI Large Cap Fund,HLICF,Active,Life Insurance,Mutual Funds,,
+364,Daramkhola Hydro Energy Limited,DHEL,Active,Hydro Power,Equity,,
+365,Sagar Distillery Limited,SAGAR,Active,Manufacturing And Processing,Equity,,
+366,Swastik Laghubitta Bittiya Sanstha Limited,SWASTIK,Active,Microfinance,Equity,,
+367,Bungal Hydro Limited,BUNGAL,Active,Hydro Power,Equity,,
+368,Bandipur Cablecar and Tourism Limited,BANDIPUR,Active,Hotels And Tourism,Equity,,
+369,7% Nabil Debenture 2089,NABILD2089,Active,Debenture ,Non-Convertible Debentures,,
+370,Jhapa Energy Limited,JHAPA,Active,Others,Equity,,
+371,Shreenagar Agritech Industries Limited,SAIL,Active,Manufacturing And Processing,Equity,,
+372,RBB Focus 40,RBBF40,Active,Mutual Fund,Mutual Funds,,
+373,SY Panel Nepal Limited,SYPNL,Active,Manufacturing And Processing,Equity,,
+374,Citizens Santulit Yojana,CSY,Active,Commercial Banks,Mutual Funds,,
+375,Salapa Bikas Bank Limited,SABBL,Active,Development Banks,Equity,,
+376,Reliance Spinning Mills Limited,RSML,Active,Manufacturing And Processing,Equity,,
+377,Hotel Forest Inn Limited,HFIN,Active,Hotels And Tourism,Equity,,
+378,Solu Hydropower Limited,SOHL,Active,Hydro Power,Equity,,
+379,Nepal Life Samriddhi Lagani Yojana,NSY,Active,Life Insurance,Mutual Funds,,
+380,Bhujung Hydropower Limited,BJHL,Active,Hydro Power,Equity,,
+381,Super Khudi Hydropower Limited,SKHL,Active,Hydro Power,Equity,,
+382,Ridge Line Energy Limited,RLEL,Active,Hydro Power,Equity,,
+383,Suryakunda Hydro Electric Limited,SKHEL,Active,Hydro Power,Equity,,
+384,Nabil 8% Perpetual Non Cumulative Preference Share,NABILPNP,Active,Debenture ,Preference Shares,,
+385,8% ICFC Finance Limited Debenture 2089,ICFCD89,Active,Debenture ,Non-Convertible Debentures,,
+386,KSBBL 9% Perpetual Non Cumulative Preference Share,KSBBLPNP,Active,Debenture ,Preference Shares,,
+387,Shikhar power Development Limited,SIPD,Active,Hydro Power,Equity,,
+388,Palpa Cement Industries Limited,PCIL,Active,Manufacturing And Processing,Equity,,
+389,SBL 8.25% Perpetual Non Cumulative Preference Share,SBLPNP,Active,Debenture ,Preference Shares,,
+390,NMB Perpetual Non Cumulative Preference Share-2081/82-8.25%,NMBPNP,Active,Debenture ,Preference Shares,,
+391,8.25% Sanima Perpetual Non Cumulative Preference Share,SANIMAPNP,Active,Debenture ,Preference Shares,,
+392,Kalinchock Hydropower Limited,KHPL,Active,Hydro Power,Equity,,
+393,8.25% Machhapuchchhre Perpetual Non Cumulative Preference Share,MBLPNP,Active,Debenture ,Preference Shares,,
+394,Sopan Pharmaceuticals Limited,SOPL,Active,Manufacturing And Processing,Equity,,
+395,Appolo Hydropower Limited,APHL,Active,Hydro Power,Equity,,
+396,Yambaling Hydropower Limited,YMHL,Active,Hydro Power,Equity,,
+397,Taksar Pikhuwa Khola Hydropower Limited,TPKHL,Active,Hydro Power,Equity,,
+398,Snow Rivers Limited,SNORL,Active,Hydro Power,Equity,,
+399,Sanigad Hydro Limited,SGHL,Active,Hydro Power,Equity,,
+400,Kalanga Hydro Limited,KAHL,Active,Hydro Power,Equity,,
+401,Everest Colour Limited,ECL,Active,Manufacturing And Processing,Equity,,
+402,Siddhartha Equity Fund 2,SEF2,Active,Debenture ,Mutual Funds,,
+403,Sanima Equity Fund-2,SAEF2,Active,Debenture ,Mutual Funds,,
+404,LS Horizon 12,LSH12,Active,Debenture ,Mutual Funds,,
+405,Reliable Samriddhi Yojana -2,RSY2,Active,Life Insurance,Mutual Funds,,
+406,Mount Everest Power Development Limited,MEPDL,Active,Hydro Power,Equity,,
+407,Sarvottam Paints Industries Limited,SAPIL,Active,Manufacturing And Processing,Equity,,
+408,"6.25% Prime Bank Debenture, 2093",PBD93,Active,Debenture ,Non-Convertible Debentures,,
+409,7% Laxmi Sunrise Debenture 2092,LSD92,Active,Debenture ,Non-Convertible Debentures,,
+410,Gurans Life Insurance Company Limited,GLICL,Merged,Life Insurance,Equity,,
+411,Nepal Bangaladesh Bank Limited,NBB,Aquired,Commercial Banks,Equity,,

@@ -28,6 +28,7 @@ from ae3_tl.report_metadata import report_filename
 from ae3_tl.security_reference import identify_security, load_security_reference
 from ae3_tl.serve.render import has_text
 from ae3_tl.serve.settings import load_settings
+from ae3_tl.table_quality import assess_table_quality
 from ae3_tl.translate import make_translator
 
 IMAGE_EXTENSIONS = {
@@ -276,6 +277,23 @@ def main() -> int:
 
     listed_path = args.listed_securities or folder / "Listed_Securities.csv"
     stock_ids_path = args.stock_ids or folder / "Stock_IDs.csv"
+    if not listed_path.is_file() or not stock_ids_path.is_file():
+        bundled_listed = ROOT / "data" / "Listed_Securities.csv"
+        bundled_stock_ids = ROOT / "data" / "Stock_IDs.csv"
+        if bundled_listed.is_file() and bundled_stock_ids.is_file():
+            if args.listed_securities or args.stock_ids:
+                print(
+                    "A supplied reference CSV path is missing; using the bundled "
+                    "reference files instead.",
+                    file=sys.stderr,
+                )
+            else:
+                print(
+                    "Reference CSVs not found in the reports folder; "
+                    "using the bundled NEPSE reference files.",
+                    file=sys.stderr,
+                )
+            listed_path, stock_ids_path = bundled_listed, bundled_stock_ids
     try:
         securities = load_security_reference(listed_path, stock_ids_path)
     except (OSError, ValueError) as error:
@@ -370,6 +388,23 @@ def main() -> int:
                     f"NO DATA {source}: {status}",
                     file=sys.stderr,
                 )
+                continue
+            quality = assess_table_quality(
+                [grid for _, grid in extracted_tables]
+            )
+            if not quality["passed"]:
+                status = (
+                    "low-quality table fragments rejected "
+                    f"(cells={quality['nonempty_cells']}, "
+                    f"numeric_cells={quality['numeric_cells']}, "
+                    f"multi-cell_rows={quality['populated_rows']})"
+                )
+                manifest.append(manifest_row(
+                    str(source), total_word_count, total_detected_tables,
+                    total_detected_cells, words_inside_tables, 0,
+                    status, "", metadata,
+                ))
+                print(f"NO OUTPUT {source}: {status}", file=sys.stderr)
                 continue
             if missing:
                 status = "missing filename metadata: " + ", ".join(missing)

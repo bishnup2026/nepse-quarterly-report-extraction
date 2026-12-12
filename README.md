@@ -181,6 +181,8 @@ paths with `--listed-securities` and `--stock-ids`. If required metadata cannot
 be identified, it records the missing fields in `extraction_manifest.csv`
 instead of guessing an output name. The manifest also distinguishes zero
 detected tables from detected tables with no OCR words assigned to their area.
+The extractor rejects fragment-only tables rather than saving a tiny,
+misleading CSV. Very short or sparse tables may need manual review.
 
 ```bash
 # Windows
@@ -235,7 +237,9 @@ argospm install translate-ne_en
 python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction"
 ```
 
-Expected reference files in that folder:
+The supplied security reference CSVs are bundled with the repository and used
+automatically. If newer reference data is available, place these files in the
+input folder to override the bundled copies:
 
 ```text
 Listed_Securities.csv
