@@ -11,6 +11,7 @@ from ae3_tl.report_metadata import (
     metadata_from_text,
     report_filename,
 )
+from ae3_tl.security_reference import identify_security, load_security_reference
 
 
 def test_contains_nepali():
@@ -103,3 +104,48 @@ def test_ocr_requests_tsv_without_external_config_file(monkeypatch):
     assert words[0]["text"] == "National"
     assert ["-c", "tessedit_create_tsv=1"] == calls[:2]
     assert "tsv" not in calls
+
+
+def test_security_reference_maps_symbol_to_nepse_id_and_company(tmp_path):
+    listed = tmp_path / "Listed_Securities.csv"
+    listed.write_text(
+        "SN,Name ,Symbol ,Status ,Sector \n"
+        "27,National Life Insurance Co. Ltd.,NLICL,Active,Life Insurance\n",
+        encoding="utf-8",
+    )
+    ids = tmp_path / "Stock_IDs.csv"
+    ids.write_text(
+        "stockSymbol,stockId\nNLICL,178\n",
+        encoding="utf-8",
+    )
+    reference = load_security_reference(listed, ids)
+    metadata = identify_security("178. Q1 082-083_NLICL", "", reference)
+    assert metadata == {
+        "quarter": "Q1",
+        "fiscal_year": "082-083",
+        "symbol": "NLICL",
+        "company_name": "National Life Insurance Co. Ltd.",
+        "sector": "Life Insurance",
+        "nepse_id": "178",
+    }
+
+
+def test_security_reference_finds_symbol_in_ocr_name(tmp_path):
+    listed = tmp_path / "Listed_Securities.csv"
+    listed.write_text(
+        "SN,Name,Symbol,Status,Sector\n"
+        "244,Crest Micro Life Insurance Limited,CREST,Active,Life Insurance\n",
+        encoding="utf-8",
+    )
+    ids = tmp_path / "Stock_IDs.csv"
+    ids.write_text("stockSymbol,stockId\nCREST,9252\n", encoding="utf-8")
+    reference = load_security_reference(listed, ids)
+    metadata = identify_security(
+        "1770862576-crest",
+        "First Quarter FY 2082/83 Crest Micro Life Insurance Limited",
+        reference,
+    )
+    assert metadata["nepse_id"] == "9252"
+    assert metadata["symbol"] == "CREST"
+    assert metadata["quarter"] == "Q1"
+    assert metadata["fiscal_year"] == "082-083"

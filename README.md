@@ -173,11 +173,14 @@ a folder and writes one UTF-8 CSV per report image, beside its source. All
 detected tables are stacked in that CSV and labeled `Table 1`, `Table 2`, etc.
 The output name follows `NEPSEID_Qn_FYY-FYY_SYMBOL.csv` (for example,
 `188_Q1_083-084_LICN.csv`). It reads the fields from a matching source filename
-first, then tries to infer missing fields from page OCR. If required metadata
-cannot be identified, it records the missing fields in `extraction_manifest.csv`
-instead of guessing an output name. For reports without extracted cell text,
-the manifest distinguishes zero detected tables from detected tables with no
-OCR words assigned to their area.
+first, then tries to infer quarter and fiscal year from page OCR. Company
+symbol/name/sector are matched against `Listed_Securities.csv`, and the NEPSE
+ID is obtained by mapping the symbol through `Stock_IDs.csv`. Put both reference
+files in the input folder alongside the reports. Alternatively, pass explicit
+paths with `--listed-securities` and `--stock-ids`. If required metadata cannot
+be identified, it records the missing fields in `extraction_manifest.csv`
+instead of guessing an output name. The manifest also distinguishes zero
+detected tables from detected tables with no OCR words assigned to their area.
 
 ```bash
 # Windows
@@ -230,6 +233,13 @@ Nepali-to-English translation is optional and uses Argos offline models:
 python -m pip install -e ".[translation]"
 argospm install translate-ne_en
 python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction"
+```
+
+Expected reference files in that folder:
+
+```text
+Listed_Securities.csv
+Stock_IDs.csv
 ```
 
 Set `NEPSE_TRANSLATOR=none` or pass `--no-translate` to leave Nepali text

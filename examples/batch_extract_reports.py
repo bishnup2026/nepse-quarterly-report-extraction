@@ -24,7 +24,8 @@ sys.path.insert(0, str(SRC))
 from ae3_tl import ocr
 from ae3_tl.backends import create_engine
 from ae3_tl.image import service
-from ae3_tl.report_metadata import report_filename, report_metadata
+from ae3_tl.report_metadata import report_filename
+from ae3_tl.security_reference import identify_security, load_security_reference
 from ae3_tl.serve.render import has_text
 from ae3_tl.serve.settings import load_settings
 from ae3_tl.translate import make_translator
@@ -125,6 +126,30 @@ def write_csv(path: Path, grid: list[list[str]]) -> None:
         csv.writer(handle, lineterminator="\n").writerows(grid)
 
 
+def manifest_row(
+    source: str,
+    ocr_word_count: int | str,
+    tables_detected: int | str,
+    cells_detected: int | str,
+    words_inside_tables: int | str,
+    tables_extracted: int | str,
+    status: str,
+    csv_file: str,
+    metadata: dict[str, str] | None = None,
+) -> tuple:
+    metadata = metadata or {}
+    return (
+        source, ocr_word_count, tables_detected, cells_detected,
+        words_inside_tables, tables_extracted, status, csv_file,
+        metadata.get("nepse_id", ""),
+        metadata.get("symbol", ""),
+        metadata.get("company_name", ""),
+        metadata.get("sector", ""),
+        metadata.get("quarter", ""),
+        metadata.get("fiscal_year", ""),
+    )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -161,6 +186,16 @@ def main() -> int:
         choices=range(1, 17),
         metavar="COUNT",
         help="ONNX CPU inference threads; use 1 to keep the computer responsive (default: 1)",
+    )
+    parser.add_argument(
+        "--listed-securities",
+        type=Path,
+        help="securities reference CSV (default: Listed_Securities.csv in the input folder)",
+    )
+    parser.add_argument(
+        "--stock-ids",
+        type=Path,
+        help="symbol-to-NEPSE-ID CSV (default: Stock_IDs.csv in the input folder)",
     )
     args = parser.parse_args()
 
@@ -239,6 +274,19 @@ def main() -> int:
                 print(f"OCR ERROR {source}: {error}", file=sys.stderr)
         return 0
 
+    listed_path = args.listed_securities or folder / "Listed_Securities.csv"
+    stock_ids_path = args.stock_ids or folder / "Stock_IDs.csv"
+    try:
+        securities = load_security_reference(listed_path, stock_ids_path)
+    except (OSError, ValueError) as error:
+        print(f"Could not load NEPSE reference files: {error}", file=sys.stderr)
+        print(
+            "Place Listed_Securities.csv and Stock_IDs.csv in the input folder, "
+            "or pass --listed-securities and --stock-ids.",
+            file=sys.stderr,
+        )
+        return 5
+
     from examples.run_local import download
 
     download()
@@ -294,7 +342,11 @@ def main() -> int:
                         continue
                     extracted_tables.append((len(extracted_tables) + 1, grid))
 
-            metadata = report_metadata(source.stem, ocr_text(all_ocr_words))
+            metadata = identify_security(
+                source.stem,
+                ocr_text(all_ocr_words),
+                securities,
+            )
             missing = [
                 field for field in ("nepse_id", "quarter", "fiscal_year", "symbol")
                 if not metadata.get(field)
@@ -310,9 +362,9 @@ def main() -> int:
                         f"detected; {words_inside_tables} OCR words inside table areas; "
                         "no cell text recovered"
                     )
-                manifest.append((
+                manifest.append(manifest_row(
                     str(source), total_word_count, total_detected_tables,
-                    total_detected_cells, words_inside_tables, "", status, "",
+                    total_detected_cells, words_inside_tables, "", status, "", metadata,
                 ))
                 print(
                     f"NO DATA {source}: {status}",
@@ -321,9 +373,9 @@ def main() -> int:
                 continue
             if missing:
                 status = "missing filename metadata: " + ", ".join(missing)
-                manifest.append((
+                manifest.append(manifest_row(
                     str(source), total_word_count, total_detected_tables,
-                    total_detected_cells, words_inside_tables, "", status, "",
+                    total_detected_cells, words_inside_tables, "", status, "", metadata,
                 ))
                 print(f"NO OUTPUT {source}: {status}", file=sys.stderr)
                 continue
@@ -331,22 +383,24 @@ def main() -> int:
             output = source.with_name(report_filename(metadata))
             if output.exists() and not args.overwrite:
                 status = f"output already exists; refusing to overwrite: {output.name}"
-                manifest.append((
+                manifest.append(manifest_row(
                     str(source), total_word_count, total_detected_tables,
-                    total_detected_cells, words_inside_tables, "", status, "",
+                    total_detected_cells, words_inside_tables, "", status, "", metadata,
                 ))
                 print(f"NO OUTPUT {source}: {status}", file=sys.stderr)
                 continue
             write_csv(output, report_tables_csv(extracted_tables))
-            manifest.append((
+            manifest.append(manifest_row(
                 str(source), total_word_count, total_detected_tables,
                 total_detected_cells, words_inside_tables,
-                len(extracted_tables), "ok", str(output)
+                len(extracted_tables), "ok", str(output), metadata,
             ))
             print(f"WROTE {output}")
         except Exception as error:
             print(f"FAILED {source}: {error}", file=sys.stderr)
-            manifest.append((str(source), "", "", "", "", "", f"error: {error}", ""))
+            manifest.append(manifest_row(
+                str(source), "", "", "", "", "", f"error: {error}", "",
+            ))
 
     manifest_path = folder / "extraction_manifest.csv"
     with manifest_path.open("w", newline="", encoding="utf-8-sig") as handle:
@@ -354,6 +408,7 @@ def main() -> int:
         writer.writerow([
             "source", "ocr_words", "tables_detected", "cells_detected",
             "ocr_words_inside_tables", "tables_extracted", "status", "csv_file",
+            "nepse_id", "symbol", "company_name", "sector", "quarter", "fiscal_year",
         ])
         writer.writerows(manifest)
 
