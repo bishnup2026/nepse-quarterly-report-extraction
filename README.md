@@ -186,6 +186,8 @@ python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Deskt
 ```
 
 Use `--overwrite` to replace an existing CSV with the same report name.
+The batch command defaults to Tesseract page-segmentation mode 6. You can
+override it with `--psm MODE` if a scan's layout works better with another mode.
 
 Install Tesseract with both required language models on Windows. From the
 repository root, run this in PowerShell:

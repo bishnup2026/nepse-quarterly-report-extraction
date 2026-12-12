@@ -126,6 +126,14 @@ def main() -> int:
     parser.add_argument("--no-translate", action="store_true", help="keep Nepali text")
     parser.add_argument("--ocr-lang", default="eng+nep", help="Tesseract language(s)")
     parser.add_argument(
+        "--psm",
+        type=int,
+        default=6,
+        choices=range(3, 14),
+        metavar="MODE",
+        help="Tesseract page segmentation mode (default: 6, uniform text block)",
+    )
+    parser.add_argument(
         "--overwrite",
         action="store_true",
         help="replace an existing CSV with the same NEPSE report filename",
@@ -193,7 +201,11 @@ def main() -> int:
             total_word_count = 0
             for frame_index, frame in enumerate(frames, start=1):
                 with Image.open(io.BytesIO(frame)) as image:
-                    words = ocr.words_from_image(image, lang=args.ocr_lang)
+                    words = ocr.words_from_image(
+                        image,
+                        psm=args.psm,
+                        lang=args.ocr_lang,
+                    )
                 all_ocr_words.extend(words)
                 total_word_count += len(words)
                 document = service.extract(
