@@ -141,23 +141,33 @@ def main() -> int:
             for frame_index, frame in enumerate(frames, start=1):
                 document = service.extract(engine, settings, frame, fmt="json", rotation="auto")
                 tables = document.get("tables") or []
+                word_count = document.get("words", 0)
                 suffix = f"_{frame_index}" if len(frames) > 1 else ""
                 if not tables:
                     manifest.append((
-                        str(source), frame_index, "", "no tables detected", ""
+                        str(source), frame_index, word_count, "", "no tables detected", ""
                     ))
-                    print(f"NO TABLES {source} (frame {frame_index})", file=sys.stderr)
+                    print(
+                        f"NO TABLES {source} (frame {frame_index}; "
+                        f"Tesseract recognized {word_count} words)",
+                        file=sys.stderr,
+                    )
                     continue
 
                 for table_index, table in enumerate(tables, start=1):
                     grid = table_grid(table, translate)
                     if not has_text(grid):
+                        status = (
+                            f"no cell text; OCR recognized {word_count} words"
+                            if word_count
+                            else "no cell text; OCR recognized 0 words"
+                        )
                         manifest.append((
-                            str(source), frame_index, table_index,
-                            "table detected but no cell text extracted", "",
+                            str(source), frame_index, word_count, table_index, status, "",
                         ))
                         print(
-                            f"NO TEXT {source} (frame {frame_index}, table {table_index})",
+                            f"NO TEXT {source} (frame {frame_index}, table {table_index}; "
+                            f"Tesseract recognized {word_count} words)",
                             file=sys.stderr,
                         )
                         continue
@@ -167,17 +177,17 @@ def main() -> int:
                     )
                     write_csv(output, grid)
                     manifest.append((
-                        str(source), frame_index, table_index, "ok", str(output)
+                        str(source), frame_index, word_count, table_index, "ok", str(output)
                     ))
                     print(f"WROTE {output}")
         except Exception as error:
             print(f"FAILED {source}: {error}", file=sys.stderr)
-            manifest.append((str(source), "", "", f"error: {error}", ""))
+            manifest.append((str(source), "", "", "", f"error: {error}", ""))
 
     manifest_path = folder / "extraction_manifest.csv"
     with manifest_path.open("w", newline="", encoding="utf-8-sig") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["source", "frame", "table", "status", "csv_file"])
+        writer.writerow(["source", "frame", "ocr_words", "table", "status", "csv_file"])
         writer.writerows(manifest)
 
     print(f"Processed {len(files)} image files.")
