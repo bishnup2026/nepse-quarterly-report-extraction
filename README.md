@@ -175,7 +175,9 @@ The output name follows `NEPSEID_Qn_FYY-FYY_SYMBOL.csv` (for example,
 `188_Q1_083-084_LICN.csv`). It reads the fields from a matching source filename
 first, then tries to infer missing fields from page OCR. If required metadata
 cannot be identified, it records the missing fields in `extraction_manifest.csv`
-instead of guessing an output name.
+instead of guessing an output name. For reports without extracted cell text,
+the manifest distinguishes zero detected tables from detected tables with no
+OCR words assigned to their area.
 
 ```bash
 # Windows

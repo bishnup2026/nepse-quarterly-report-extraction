@@ -86,6 +86,17 @@ def table_grid(table: dict, translate, ocr_words: list[dict] | None = None) -> l
     return grid
 
 
+def words_inside_box(words: list[dict], box: list[float] | None) -> int:
+    if not box:
+        return 0
+    x0, y0, x1, y1 = box
+    return sum(
+        x0 <= (word["bbox"][0] + word["bbox"][2]) / 2 <= x1
+        and y0 <= (word["bbox"][1] + word["bbox"][3]) / 2 <= y1
+        for word in words
+    )
+
+
 def ocr_text(words: list[dict]) -> str:
     lines: dict[tuple[int, int], list[dict]] = {}
     for word in words:
@@ -242,6 +253,9 @@ def main() -> int:
             extracted_tables = []
             all_ocr_words = []
             total_word_count = 0
+            total_detected_tables = 0
+            total_detected_cells = 0
+            words_inside_tables = 0
             for frame_index, frame in enumerate(frames, start=1):
                 with Image.open(io.BytesIO(frame)) as image:
                     words, used_psm, used_lang = ocr.words_from_image_with_fallback(
@@ -265,10 +279,16 @@ def main() -> int:
                     rotation="auto",
                 )
                 tables = document.get("tables") or []
+                total_detected_tables += len(tables)
                 if not tables:
                     continue
 
                 for table_index, table in enumerate(tables, start=1):
+                    cells = table.get("cells") or []
+                    total_detected_cells += len(cells)
+                    words_inside_tables += words_inside_box(
+                        words, table.get("model_box") or table.get("box")
+                    )
                     grid = table_grid(table, translate, words)
                     if not has_text(grid):
                         continue
@@ -280,39 +300,61 @@ def main() -> int:
                 if not metadata.get(field)
             ]
             if not extracted_tables:
-                status = (
-                    f"no table text extracted; OCR recognized {total_word_count} words"
-                )
+                if total_detected_tables == 0:
+                    status = (
+                        f"no tables detected; OCR recognized {total_word_count} words"
+                    )
+                else:
+                    status = (
+                        f"{total_detected_tables} tables/{total_detected_cells} cells "
+                        f"detected; {words_inside_tables} OCR words inside table areas; "
+                        "no cell text recovered"
+                    )
                 manifest.append((
-                    str(source), total_word_count, "", status, "",
+                    str(source), total_word_count, total_detected_tables,
+                    total_detected_cells, words_inside_tables, "", status, "",
                 ))
-                print(f"NO DATA {source}: {status}", file=sys.stderr)
+                print(
+                    f"NO DATA {source}: {status}",
+                    file=sys.stderr,
+                )
                 continue
             if missing:
                 status = "missing filename metadata: " + ", ".join(missing)
-                manifest.append((str(source), total_word_count, "", status, ""))
+                manifest.append((
+                    str(source), total_word_count, total_detected_tables,
+                    total_detected_cells, words_inside_tables, "", status, "",
+                ))
                 print(f"NO OUTPUT {source}: {status}", file=sys.stderr)
                 continue
 
             output = source.with_name(report_filename(metadata))
             if output.exists() and not args.overwrite:
                 status = f"output already exists; refusing to overwrite: {output.name}"
-                manifest.append((str(source), total_word_count, "", status, ""))
+                manifest.append((
+                    str(source), total_word_count, total_detected_tables,
+                    total_detected_cells, words_inside_tables, "", status, "",
+                ))
                 print(f"NO OUTPUT {source}: {status}", file=sys.stderr)
                 continue
             write_csv(output, report_tables_csv(extracted_tables))
             manifest.append((
-                str(source), total_word_count, len(extracted_tables), "ok", str(output)
+                str(source), total_word_count, total_detected_tables,
+                total_detected_cells, words_inside_tables,
+                len(extracted_tables), "ok", str(output)
             ))
             print(f"WROTE {output}")
         except Exception as error:
             print(f"FAILED {source}: {error}", file=sys.stderr)
-            manifest.append((str(source), "", "", f"error: {error}", ""))
+            manifest.append((str(source), "", "", "", "", "", f"error: {error}", ""))
 
     manifest_path = folder / "extraction_manifest.csv"
     with manifest_path.open("w", newline="", encoding="utf-8-sig") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["source", "ocr_words", "tables_extracted", "status", "csv_file"])
+        writer.writerow([
+            "source", "ocr_words", "tables_detected", "cells_detected",
+            "ocr_words_inside_tables", "tables_extracted", "status", "csv_file",
+        ])
         writer.writerows(manifest)
 
     print(f"Processed {len(files)} image files.")
