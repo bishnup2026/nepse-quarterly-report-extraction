@@ -180,13 +180,20 @@ python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Deskt
 python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction" --recursive
 ```
 
-Install the advanced OCR languages before processing Nepali reports:
+Install Tesseract with both required language models on Windows. From the
+repository root, run this in PowerShell:
 
-```bash
-tesseract --list-langs
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass
+.\scripts\install_tesseract_windows.ps1
 ```
 
-Tesseract must list both `eng` and `nep`. On Ubuntu, Debian, or WSL:
+The script installs Tesseract through `winget` if needed, downloads the official
+`eng` and `nep` traineddata files, and verifies both are available. Close and
+reopen PowerShell after it finishes. You can verify manually with
+`tesseract --list-langs`; its output must include `eng` and `nep`.
+
+On Ubuntu, Debian, or WSL, install the equivalent packages with:
 
 ```bash
 sudo apt install tesseract-ocr tesseract-ocr-eng tesseract-ocr-nep
