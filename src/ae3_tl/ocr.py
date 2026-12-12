@@ -51,7 +51,12 @@ def _run(image, *args: str) -> str:
     with tempfile.TemporaryDirectory(prefix="ae3ocr-") as folder:
         path = Path(folder) / "page.png"
         _readable(image).save(path, format="PNG")
-        done = subprocess.run(["tesseract", str(path), "stdout", *args],
+        command = ["tesseract", str(path), "stdout"]
+        tessdata_dir = (os.environ.get("OCR_TESSDATA_DIR")
+                        or os.environ.get("TESSDATA_PREFIX"))
+        if tessdata_dir and Path(tessdata_dir).is_dir():
+            command.extend(["--tessdata-dir", tessdata_dir])
+        done = subprocess.run([*command, *args],
                               capture_output=True, text=True, timeout=TIMEOUT_S)
         if done.returncode != 0:
             raise RuntimeError(f"tesseract failed: {done.stderr.strip()[:200]}")
@@ -112,6 +117,40 @@ def words_from_image(image, psm: int = 3, lang: str = "eng") -> list[dict]:
         })
     words.sort(key=lambda word: (word["block_num"], word["line_num"], word["span_num"]))
     return words
+
+
+def words_from_image_with_fallback(
+    image,
+    psm: int = 6,
+    lang: str = "eng+nep",
+    minimum_words: int = 10,
+) -> tuple[list[dict], int, str]:
+    """Retry sparse/empty OCR with alternate segmentation and individual languages."""
+    languages = [lang]
+    for language in ("eng", "nep"):
+        if language not in lang.split("+"):
+            languages.append(language)
+
+    candidates = [(psm, lang)]
+    candidates.extend((mode, lang) for mode in (11, 3, 4) if mode != psm)
+    candidates.extend((psm, language) for language in languages[1:])
+    best: tuple[list[dict], int, str] = ([], psm, lang)
+
+    for mode, language in candidates:
+        words = words_from_image(image, psm=mode, lang=language)
+        if (len(words), _mean_confidence(words)) > (
+            len(best[0]), _mean_confidence(best[0])
+        ):
+            best = (words, mode, language)
+        if len(words) >= minimum_words:
+            return words, mode, language
+    return best
+
+
+def _mean_confidence(words: list[dict]) -> float:
+    if not words:
+        return 0.0
+    return sum(word.get("confidence", 0.0) for word in words) / len(words)
 
 
 def orientation(image) -> int:

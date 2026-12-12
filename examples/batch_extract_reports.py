@@ -138,6 +138,19 @@ def main() -> int:
         action="store_true",
         help="replace an existing CSV with the same NEPSE report filename",
     )
+    parser.add_argument(
+        "--diagnose-ocr",
+        action="store_true",
+        help="test OCR on every image and print recognized word samples without extracting tables",
+    )
+    parser.add_argument(
+        "--threads",
+        type=int,
+        default=1,
+        choices=range(1, 17),
+        metavar="COUNT",
+        help="ONNX CPU inference threads; use 1 to keep the computer responsive (default: 1)",
+    )
     args = parser.parse_args()
 
     folder = args.folder
@@ -175,15 +188,13 @@ def main() -> int:
     except (subprocess.SubprocessError, FileNotFoundError) as error:
         print(f"Could not verify Tesseract languages: {error}", file=sys.stderr)
         return 4
+    tessdata_dir = os.environ.get("OCR_TESSDATA_DIR") or os.environ.get("TESSDATA_PREFIX")
+    if tessdata_dir and Path(tessdata_dir).is_dir():
+        os.environ["OCR_TESSDATA_DIR"] = tessdata_dir
     os.environ["OCR_LANG"] = args.ocr_lang
     os.environ["OCR_ENGINE"] = "tesseract"
+    os.environ["AE3TL_ONNX_THREADS"] = str(args.threads)
 
-    from examples.run_local import download
-
-    download()
-    settings = load_settings()
-    engine = create_engine(settings)
-    translate = make_translator(enabled=not args.no_translate)
     files = image_files(folder) if args.recursive else sorted(
         path for path in folder.iterdir()
         if path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS
@@ -191,6 +202,38 @@ def main() -> int:
     if not files:
         print(f"No supported image files found in {folder}")
         return 0
+
+    if args.diagnose_ocr:
+        for source in files:
+            try:
+                total_words = 0
+                samples = []
+                selected_modes = set()
+                for frame in decode_frames(source):
+                    with Image.open(io.BytesIO(frame)) as image:
+                        words, mode, language = ocr.words_from_image_with_fallback(
+                            image,
+                            psm=args.psm,
+                            lang=args.ocr_lang,
+                        )
+                    total_words += len(words)
+                    selected_modes.add(f"PSM {mode}/{language}")
+                    samples.extend(word["text"] for word in words)
+                print(
+                    f"{source.name}: {total_words} words; "
+                    f"{', '.join(sorted(selected_modes)) or 'no OCR run'}"
+                )
+                print("  " + " ".join(samples[:40]))
+            except Exception as error:
+                print(f"OCR ERROR {source}: {error}", file=sys.stderr)
+        return 0
+
+    from examples.run_local import download
+
+    download()
+    settings = load_settings()
+    engine = create_engine(settings)
+    translate = make_translator(enabled=not args.no_translate)
 
     manifest = []
     for source in files:
@@ -201,10 +244,15 @@ def main() -> int:
             total_word_count = 0
             for frame_index, frame in enumerate(frames, start=1):
                 with Image.open(io.BytesIO(frame)) as image:
-                    words = ocr.words_from_image(
+                    words, used_psm, used_lang = ocr.words_from_image_with_fallback(
                         image,
                         psm=args.psm,
                         lang=args.ocr_lang,
+                    )
+                if used_psm != args.psm or used_lang != args.ocr_lang:
+                    print(
+                        f"OCR fallback {source.name}: PSM {used_psm}, {used_lang}",
+                        file=sys.stderr,
                     )
                 all_ocr_words.extend(words)
                 total_word_count += len(words)

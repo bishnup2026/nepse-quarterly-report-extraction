@@ -188,6 +188,19 @@ python examples/batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Deskt
 Use `--overwrite` to replace an existing CSV with the same report name.
 The batch command defaults to Tesseract page-segmentation mode 6. You can
 override it with `--psm MODE` if a scan's layout works better with another mode.
+If extraction has been returning zero OCR words, run the OCR-only diagnostic
+first; it prints recognized word counts and samples without loading the table
+model:
+
+```powershell
+python .\examples\batch_extract_reports.py "C:\Users\BISHNU\OneDrive - 0zk0r\Desktop\Local Extraction" --diagnose-ocr
+```
+
+The OCR pass retries with other Tesseract segmentation modes and individual
+English/Nepali models when the primary pass recognizes very little text. Table
+inference runs on CPU on machines without a compatible accelerator. Use
+`--threads 1` (the default) to limit ONNX CPU threads; a virtual GPU cannot add
+hardware acceleration and may increase overhead.
 
 Install Tesseract with both required language models on Windows. From the
 repository root, run this in PowerShell:
