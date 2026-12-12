@@ -27,8 +27,10 @@ if (-not $exe) {
 }
 
 $installDir = Split-Path -Parent $exe
-$tessdata = Join-Path $installDir "tessdata"
+$tessdata = Join-Path $env:LOCALAPPDATA "Tesseract-OCR\tessdata"
 New-Item -ItemType Directory -Force -Path $tessdata | Out-Null
+$env:TESSDATA_PREFIX = $tessdata
+[Environment]::SetEnvironmentVariable("TESSDATA_PREFIX", $tessdata, "User")
 
 foreach ($language in @("eng", "nep")) {
     $target = Join-Path $tessdata "$language.traineddata"

@@ -189,8 +189,9 @@ Set-ExecutionPolicy -Scope Process Bypass
 ```
 
 The script installs Tesseract through `winget` if needed, downloads the official
-`eng` and `nep` traineddata files, and verifies both are available. Close and
-reopen PowerShell after it finishes. You can verify manually with
+`eng` and `nep` traineddata files into your user profile (no admin rights needed
+for the language files), and configures/verifies both. Close and reopen
+PowerShell after it finishes. You can verify manually with
 `tesseract --list-langs`; its output must include `eng` and `nep`.
 
 On Ubuntu, Debian, or WSL, install the equivalent packages with:
