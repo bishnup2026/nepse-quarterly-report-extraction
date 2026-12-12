@@ -77,3 +77,29 @@ def test_ocr_retries_with_an_alternate_segmentation_mode(monkeypatch):
     assert mode == 11
     assert language == "eng+nep"
     assert calls == [(6, "eng+nep"), (11, "eng+nep")]
+
+
+def test_ocr_requests_tsv_without_external_config_file(monkeypatch):
+    class ImageStub:
+        size = (1200, 1600)
+        width = 1200
+        height = 1600
+
+    output = (
+        "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth"
+        "\theight\tconf\ttext\n"
+        "5\t1\t1\t1\t1\t1\t10\t20\t30\t10\t95.0\tNational\n"
+    )
+    calls = []
+    monkeypatch.setattr(ocr, "_readable", lambda image: image)
+
+    def fake_run(image, *args):
+        calls.extend(args)
+        return output
+
+    monkeypatch.setattr(ocr, "_run", fake_run)
+    words = ocr.words_from_image(ImageStub(), psm=6, lang="eng")
+
+    assert words[0]["text"] == "National"
+    assert ["-c", "tessedit_create_tsv=1"] == calls[:2]
+    assert "tsv" not in calls

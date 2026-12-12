@@ -76,8 +76,13 @@ def _readable(image):
 def words_from_image(image, psm: int = 3, lang: str = "eng") -> list[dict]:
     """Every word Tesseract sees, with its box, block, line and span numbers."""
     source = _readable(image)
-    rows = list(csv.reader(io.StringIO(_run(source, "--psm", str(psm), "-l", lang, "tsv")),
-                           delimiter="\t"))
+    output = _run(
+        source,
+        "-c", "tessedit_create_tsv=1",
+        "--psm", str(psm),
+        "-l", lang,
+    )
+    rows = list(csv.reader(io.StringIO(output), delimiter="\t"))
     if not rows:
         return []
     header = rows[0]
